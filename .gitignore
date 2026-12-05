@@ -1,0 +1,14 @@
+# Entorno virtual y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de audio (no se suben al repositorio)
+musica/*
+!musica/.gitkeep
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+.vscode/
