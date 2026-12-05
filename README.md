@@ -31,7 +31,7 @@ Atajos de teclado: **Espacio** reproduce o pausa; **flecha izquierda/derecha** r
 ## Instalación (Windows, PowerShell)
 
 ```powershell
-git clone https://github.com/<tu-usuario>/reproductor-musica.git
+git clone https://github.com/iramloya/reproductor-musica.git
 cd reproductor-musica
 python -m venv .venv
 .venv\Scripts\activate
