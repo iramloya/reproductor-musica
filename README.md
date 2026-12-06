@@ -74,4 +74,4 @@ reproductor-musica/
 
 ## Autores
 
-Equipo 8 · Algoritmos y complejidad computacional · Universidad del Valle de México, 2026.
+Equipo 8: Rafael Laguna, Rafael Leal, Juan Pablo Loera y Jesús Iram Loya. Algoritmos y complejidad computacional, Universidad del Valle de México, 2026.
